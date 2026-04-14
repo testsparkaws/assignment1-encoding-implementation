@@ -10,9 +10,9 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 
-from scraper import AmazonReviewScraper, FlipkartReviewScraper, demo_scraper
-from data_processor import DataProcessor
-from text_encoders import TextEncodingPipeline
+from .scraper import AmazonReviewScraper, FlipkartReviewScraper, demo_scraper
+from .data_processor import DataProcessor
+from .text_encoders import TextEncodingPipeline
 
 logging.basicConfig(
     level=logging.INFO,

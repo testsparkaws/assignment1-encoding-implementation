@@ -8,7 +8,7 @@ import sys
 import numpy as np
 from pathlib import Path
 
-# Add parent directory to path
+# Add parent directory to path for imports
 sys.path.insert(0, os.path.dirname(__file__))
 
 from scraper import demo_scraper

@@ -215,7 +215,7 @@ class DataProcessor:
 
 def demo_processing():
     """Demo function to show data processing"""
-    from scraper import demo_scraper
+    from .scraper import demo_scraper
     
     # Get sample reviews
     reviews = demo_scraper()

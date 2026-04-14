@@ -307,8 +307,8 @@ class ReportGenerator:
 def demo_utilities():
     """Demonstrate utility functions"""
     
-    from scraper import demo_scraper
-    from text_encoders import TextEncodingPipeline
+    from .scraper import demo_scraper
+    from .text_encoders import TextEncodingPipeline
     
     print("\n" + "="*70)
     print("UTILITIES DEMONSTRATION")
